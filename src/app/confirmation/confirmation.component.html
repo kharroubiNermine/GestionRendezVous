@@ -1,0 +1,85 @@
+<app-navbar></app-navbar>
+<body class="bg-blue-50 font-sans ">
+  
+    <div class="max-w-3xl mx-auto mt-5">
+      <div class="bg-white backdrop-blur-xl rounded-[2.5rem] shadow-2xl p-8 md:p-12 border border-white/40  ">
+        <!-- En-tête -->
+        <div class="text-center mb-12 mt-10">
+          <div class="w-20 h-20 bg-gradient-to-br from-sky-100 to-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-xl shadow-blue-100/50  ">
+            <svg class="w-10 h-10 text-blue-600 transform -rotate-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+          <h1 class="text-3xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+            Confirmation de votre rendez-vous
+          </h1>
+        </div>
+  
+        <!-- Progression -->
+        <div class="flex justify-center mb-10">
+          <div class="flex items-center space-x-4">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-500 font-bold">1</div>
+            <div class="text-gray-400">→</div>
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-500 font-bold">2</div>
+            <div class="text-gray-400">→</div>
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-blue-400 text-white font-bold">3</div>
+          </div>
+        </div>
+  
+        <!-- Détails du rendez-vous -->
+        <div class="flex flex-col md:flex-row gap-6 mb-8">
+          <div class="flex-1 p-6 bg-[#F8FAFF] rounded-3xl border border-indigo-100">
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 flex flex-col items-center justify-center bg-white rounded-2xl shadow-sm">
+                <span class="text-2xl font-bold text-indigo-600">{{ selectedDate | date: 'dd' }}</span>
+                <span class="text-xs font-medium text-gray-400">{{ selectedDate | date: 'MMM' }}</span>
+              </div>
+              <div>
+                <p class="text-sm text-gray-500">Date prévue</p>
+                <p class="text-lg font-medium text-gray-900">{{ selectedDate | date: 'EEEE d MMMM' }}</p>
+              </div>
+            </div>
+          </div>
+  
+          <div class="flex-1 p-6 bg-[#F8FAFF] rounded-3xl border border-indigo-100">
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 flex items-center justify-center bg-white rounded-2xl shadow-sm">
+                <svg class="w-6 h-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm text-gray-500">Heure du rendez-vous</p>
+                <p class="text-lg font-medium text-gray-900">{{ selectedTime }} (45 min)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+  
+        <div class="p-6 bg-[#F8FAFF] rounded-3xl border border-indigo-100 mb-8">
+          <div class="flex items-start gap-4">
+            <div class="w-14 h-14 flex items-center justify-center bg-white rounded-2xl shadow-sm">
+              <svg class="w-6 h-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              </svg>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-lg font-medium text-gray-900">{{ selectedLocation }}</h3>
+  
+            </div>
+          </div>
+        </div>
+  
+        <!-- Boutons d'action -->
+        <div class="grid grid-cols-2 gap-4">
+          <a routerLink="/calendrier" class="px-6 py-4 rounded-2xl bg-gray-100 text-gray-700 font-medium hover:bg-gray-200 transition-all">
+            Modifier
+          </a>
+          <a   class="px-6 py-4 rounded-2xl bg-indigo-600 text-white font-medium hover:bg-indigo-700 transition-all cursor-pointer" (click)="confirmReservation()"> 
+            Confirmer le rendez-vous
+          </a>
+        </div>
+      </div>
+    </div>
+  </body>
+  

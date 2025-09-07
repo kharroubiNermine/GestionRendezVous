@@ -1,0 +1,32 @@
+
+/* Styles pour les dates désactivées */
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/* Ajouter des styles spécifiques pour les dates désactivées */
+button.bg-gray-200 {
+  background-color: #e2e8f0; /* Gris clair */
+  color: #a0aec0; /* Texte gris */
+}
+
+/* Styles pour les dates sélectionnées */
+button.bg-blue-600 {
+  background-color: #3182ce; /* Bleu foncé */
+  color: white;
+}
+
+/* Styles pour le survol des dates disponibles */
+button.enabled:hover:bg-blue-600:hover {
+  background-color: #3182ce;
+}
+
+button.enabled:hover:text-white:hover {
+  color: white;
+}
+
+button.enabled:hover:shadow-lg:hover {
+  box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.1), 0 4px 6px -2px rgba(16, 185, 129, 0.05);
+}
+

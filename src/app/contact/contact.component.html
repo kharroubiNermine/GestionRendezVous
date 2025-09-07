@@ -1,0 +1,66 @@
+<app-navbar></app-navbar>
+<body  class="bg-blue-600" >
+  
+   
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 mt-80 pt-8 pb-16 grid md:grid-cols-2 lg:grid-cols-2 gap-y-8 md:gap-x-8 md:gap-y-8 lg:gap-x-8 lg:gap-y-8 mt-9">
+        <div>
+            <h2 class="text-4xl font-bold text-gray-200">Contact</h2>
+            <p class="max-w-sm mt-4 mb-4 text-gray-200">Vous avez quelque chose à dire ? Nous sommes là pour vous aider. Remplissez le formulaire ou envoyez-le par e-mail ou appelez le téléphone.</p>
+            <div class="flex items-center mt-8 space-x-2 text-dark-600 text-gray-200">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" class="w-4 h-4">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 00-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z"></path>
+                </svg><span class="text-gray-200">10 Rue de Penthièvre - 75008 Paris, France</span>
+            </div>
+            <div class="flex items-center mt-2 space-x-2 text-gray-200 ">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" class="w-4 h-4">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"></path>
+                </svg>
+                <a href="mailto:hello@company.com">contact@digitalcook.tn</a>
+            </div>
+            <div class="flex items-center mt-2 space-x-2 text-gray-300">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" class="w-4 h-4">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12l4.5-4.5m0 0l-4.5-4.5m4.5 4.5H3.75"></path>
+                </svg><span>+ 92 666 888 0000</span>
+            </div>
+        </div>
+        <div>
+            <h2 class="text-lg font-bold text-gray-200">Leave a Message</h2>
+            <p class="max-w-sm mt-4 mb-4 text-gray-200">Need any help? Reach out to us!</p>
+  
+            <form action="#" method="POST">
+                <div class="mt-8 grid grid-cols-1 gap-x-0 gap-y-4 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-8">
+                    <div>
+                        <label for="first_name" class="block text-sm font-semibold leading-6 text-gray-200">First name</label>
+                        <div class="mt-2">
+                            <input id="first_name" name="first_name" type="text" required class="py-2 px-3 text-sm text-gray-900 dark:bg-gray-800 dark:text-gray-100 border-2 border-gray-200 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-gray-100">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="last_name" class="block text-sm font-semibold leading-6 text-gray-200">Last name</label>
+                        <div class="mt-2">
+                            <input id="last_name" name="last_name" type="text" required class="py-2 px-3 text-sm text-gray-900 dark:bg-gray-800 dark:text-gray-100 border-2 border-gray-200 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-gray-100">
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-4">
+                    <label for="email" class="block text-sm font-semibold leading-6 text-gray-200">Email</label>
+                    <div class="mt-2">
+                        <input id="email" name="email" type="email" required class="py-2 px-3 text-sm text-gray-900 dark:bg-gray-800 dark:text-gray-100 border-2 border-gray-200 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-gray-100">
+                    </div>
+                </div>
+                <div class="mt-4">
+                    <label for="message" class="block text-sm font-semibold leading-6 text-gray-200">Message</label>
+                    <div class="mt-2">
+                        <textarea id="message" name="message" rows="4" required class="py-2 px-3 text-sm text-gray-900 dark:bg-gray-800 dark:text-gray-100 border-2 border-gray-200 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-gray-100"></textarea>
+                    </div>
+                </div>
+                <div class="mt-8">
+                    <button type="submit" class="w-full py-3 px-4 text-base font-medium text-blue-700 bg-gray-200 hover:bg-blue-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-gray-100 rounded-md">
+                        Submit
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+ 
+    </body>

@@ -1,0 +1,40 @@
+<nav class="relative flex items-center justify-between sm:h-10 md:justify-center py-6 px-4">
+    <div class="flex items-center flex-1 md:absolute md:inset-y-0 md:left-0">
+        <div class="flex items-center justify-between w-full md:w-auto">
+            <a aria-label="Home">
+                <img src="assets/digitalcooklogo.png" height="200" width="200" />
+            </a>
+        </div>
+    </div>
+    <div class="hidden md:flex md:space-x-20">
+        <a routerLink="/home" routerLinkActive="font-bold text-blue-400"
+            class="font-medium text-blue-800 hover:text-blue-400 transition duration-150 text-xl">Accueil</a>
+        <a routerLink="/lieu" *ngIf="isAuthenticated && userRole === 'client'"  routerLinkActive="font-bold text-blue-400"
+            class="font-medium text-blue-800 hover:text-blue-400 transition duration-150 text-xl">Services</a>
+        <a routerLink="/contact" routerLinkActive="font-bold text-blue-400"
+            class="font-medium text-blue-800 hover:text-blue-400 transition duration-150 text-xl">Contact</a>
+
+        <!-- Show DashboardClient only if authenticated and role is 'client' -->
+        <a *ngIf="isAuthenticated && userRole === 'client'" routerLink="/dashboardclient" routerLinkActive="font-bold text-blue-400"
+            class="font-medium text-blue-800 hover:text-blue-400 transition duration-150 text-xl">DashboardClient</a>
+    </div>
+    <div class="hidden md:absolute md:flex md:items-center md:justify-end md:inset-y-0 md:right-2">
+        <!-- Show SignUp button only if not authenticated -->
+        <a *ngIf="!isAuthenticated" routerLink="/signUp"
+            class="inline-flex items-center px-4 py-2 border border-transparent text-base leading-6 font-medium rounded-md text-white bg-blue-600 hover:bg-blue-500 focus:outline-none focus:border-blue-700 transition duration-150 ease-in-out">
+            SignUp
+        </a>
+    </div>
+    <div class="hidden md:absolute md:flex md:items-center md:justify-end md:inset-y-0 md:right-40">
+        <!-- Show SignIn button only if not authenticated -->
+        <a *ngIf="!isAuthenticated" routerLink="/signIn"
+            class="inline-flex items-center px-4 py-2 border border-transparent text-base leading-6 font-medium rounded-md text-white bg-blue-600 hover:bg-blue-500 focus:outline-none focus:border-blue-700 transition duration-150 ease-in-out">
+            SignIn
+        </a>
+        <!-- Show Logout button if authenticated -->
+        <a *ngIf="isAuthenticated" (click)="logout()" routerLink="/home"
+            class="inline-flex items-center px-4 py-2 border border-transparent text-base leading-6 font-medium rounded-md text-white bg-blue-600 hover:bg-red-500 focus:outline-none focus:border-red-700 transition duration-150 ease-in-out cursor-pointer">
+            Logout
+        </a>
+    </div>
+</nav>

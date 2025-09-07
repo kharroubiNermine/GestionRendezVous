@@ -1,0 +1,8 @@
+/* Ajoutez ces styles dans votre fichier CSS global ou dans le composant Angular */
+button {
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  tr {
+    transition: background-color 0.3s ease;
+  }

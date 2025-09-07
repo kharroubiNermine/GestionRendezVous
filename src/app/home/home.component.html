@@ -1,0 +1,164 @@
+<app-navbar></app-navbar>
+<body class="bg-blue-700 mt-5 " style="width:100%;">
+  
+    <div class="relative w-full h-full lg:w-full lg:h-auto pt-0">
+        <img class="w-full  brightness-50" src="w-full h-full object-cover" src="https://cdn.futura-sciences.com/buildsv6/images/wide1920/9/3/c/93ccc83816_50159235_consultant-informatique1.jpg" alt="" style=" height:95vh ; width: 100%;">
+    </div>
+    
+    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/5  w-full max-w-lg bg-white md:max-w-3xl md:z-10 md:shadow-lg md:w-3/5 flex justify-center items-center p-17 md:px-30 rounded-2xl">
+        <div class="flex flex-col">
+        <!-- Text Wrapper -->
+        <div class="flex flex-col p-12 md:px-14">
+            <h2 class=" font-medium uppercase text-blue-700 lg:text-3xl">Simplifiez la gestion de vos rendez-vous</h2>
+            <p class="mt-4">
+                Organisez vos rendez-vous en toute simplicité !
+            Nous vous offrons un moyen rapide et pratique de choisir le lieu, la date et l'heure qui vous conviennent le mieux. Accédez à une interface moderne, découvrez des outils adaptés à vos besoins, et laissez-nous vous aider à gagner du temps et de l'énergie.
+            </p>
+            <!-- Button Container -->
+            <div class="mt-8 ">
+                <a routerLink="/signUp"
+                    class="inline-block rounded-lg w-full text-center text-lg font-medium text-white bg-blue-700  py-5 px-30 hover:bg-blue-600 hover:shadow-md md:w-48">Réservez maintenant</a>
+            </div>
+        </div>
+        <!-- Close Text Wrapper -->
+    </div>
+</div>
+        
+  <!-- Close Text Column -->
+<section id="valeur" class="mb-100 animate-fade-in-up mt-30 bg-blue-700" style="animation-delay: 0.2s;">
+    <h2 class="text-3xl font-extrabold mb-10 text-primary-light text-gray-200 sm:text-4xl  text-center mt-20"  >Processus de réservation</h2>
+    <p class="text-xl mb-20 text-gray-200 sm:text-3xl text-center ">Suivez Ces Étapes pour Réserver Votre Rendez-vous</p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div  class="bg-gray-100  p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:scale-105 transition-transform">
+            
+            <h3 class="text-xl font-semibold mb-2 text-blue-600 " >Sélectionnez un emplacement</h3>
+            <p class="mb-4 " >Fournir des évaluations techniques impartiales et fiables.</p>
+
+        </div>
+        <div class="bg-gray-100 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:scale-105 transition-transform">
+       
+            <h3 class="text-xl font-semibold mb-2 text-blue-600">Choisissez votre heure</h3>
+          <p>  Intégrer des technologies avancées pour un processus de recrutement optimisé.  </p>        
+        </div>
+        <div class="bg-gray-100 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:scale-105 transition-transform">
+            <h3 class="text-xl font-semibold mb-2 text-blue-600">Confirmez votre rendez-vous</h3>
+            <p class="mb-4">S'adapter aux besoins spécifiques des différents rôles techniques et évoluer avec les tendances du marché.</p>
+
+        </div>
+        <div class="bg-gray-100 dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 transform hover:scale-105 transition-transform">
+            <h3 class="text-xl font-semibold mb-2 text-blue-600">Équité</h3>
+            <p class="mb-4">S'adapter aux besoins spécifiques des différents rôles techniques et évoluer avec les tendances du marché.</p>
+    
+        </div>
+    </div>
+</section>
+
+<section class="py-10 bg-blue-700 sm:py-16 lg:py-24">
+    <div class="px-4 mx-auto sm:px-6 lg:px-8 max-w-7xl">
+        <div class="max-w-2xl mx-auto text-center">
+            <h2 class="text-3xl font-bold leading-tight text-gray-200 sm:text-4xl lg:text-5xl">
+                Explorer les questions courantes
+            </h2>
+        </div>
+        <div class="max-w-3xl mx-auto mt-8 space-y-4 md:mt-16">
+            <!-- Question 1 -->
+            <div
+                class="transition-all duration-200 bg-white border border-gray-200 shadow-lg cursor-pointer hover:bg-gray-50">
+                <button type="button" id="question1" data-state="closed"
+                    class="flex items-center justify-between w-full px-4 py-5 sm:p-6">
+                    <span class="text-lg font-semibold text-black">Puis-je modifier ma réservation après l'avoir confirmée ?</span>
+                    <svg id="arrow1" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                        class="w-6 h-6 text-gray-400 transform">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div id="answer1" class="px-4 pb-5 sm:px-6 sm:pb-6 hidden">
+                    <p>Une fois que vous avez confirmé votre rendez-vous, vous ne pouvez pas le modifier directement depuis cette page. Pour toute modification, veuillez contacter l'agent via notre support.</p>
+                </div>
+            </div>
+            <!-- Question 2 -->
+            <div
+                class="transition-all duration-200 bg-white border border-gray-200 shadow-lg cursor-pointer hover:bg-gray-50">
+                <button type="button" id="question2" data-state="closed"
+                    class="flex items-center justify-between w-full px-4 py-5 sm:p-6">
+                    <span class="text-lg font-semibold text-black">Que se passe-t-il après la confirmation de mon rendez-vous?</span>
+                    <svg id="arrow2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                        class="w-6 h-6 text-gray-400 transform">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div id="answer2" class="px-4 pb-5 sm:px-6 sm:pb-6 hidden">
+                    <p>Une fois la date et l'heure confirmées, vous recevrez une notification et votre rendez-vous sera enregistré dans le tableau de bord de l'agent.</p>
+                </div>
+            </div>
+            <!-- Question 3 -->
+            <div
+                class="transition-all duration-200 bg-white border border-gray-200 shadow-lg cursor-pointer hover:bg-gray-50">
+                <button type="button" id="question3" data-state="closed"
+                    class="flex items-center justify-between w-full px-4 py-5 sm:p-6">
+                    <span class="text-lg font-semibold text-black">Comment puis-je annuler ou reprogrammer mon rendez-vous ?</span>
+                    <svg id="arrow3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                        class="w-6 h-6 text-gray-400 transform">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div id="answer3" class="px-4 pb-5 sm:px-6 sm:pb-6 hidden">
+                    <p>Si vous avez besoin d'annuler ou de reprogrammer, veuillez contacter directement l'agent. Vous trouverez les informations de contact dans votre tableau de bord</p>
+                </div>
+            </div>
+            <!-- Question 4 -->
+            <div
+                class="transition-all duration-200 bg-white border border-gray-200 shadow-lg cursor-pointer hover:bg-gray-50">
+                <button type="button" id="question4" data-state="closed"
+                    class="flex items-center justify-between w-full px-4 py-5 sm:p-6">
+                    <span class="text-lg font-semibold text-black">Que faire si je n'arrive pas à confirmer mon rendez-vous ?</span>
+                    <svg id="arrow4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                        class="w-6 h-6 text-gray-400 transform">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div id="answer4" class="px-4 pb-5 sm:px-6 sm:pb-6 hidden">
+                    <p>Si vous rencontrez des difficultés pour confirmer, essayez de recharger la page ou de vérifier que vous avez bien sélectionné toutes les informations nécessaires. Si cela persiste, contactez notre support.</p>
+                </div>
+            </div>
+        </div>
+        <p class="text-center text-gray-200 text-base mt-9">
+            Vous avez d’autres questions ? 
+            <span>
+               <a  class="cursor-pointer font-medium text-blue-300 transition-all duration-200 hover:underline" routerLink="/contact">Contactez notre support</a></span>
+        </p>
+    </div>
+  
+</section>
+
+
+  <!-- Contact Section -->
+  
+  
+  
+  <!-- Footer -->
+  <footer class="bg-gray-50 dark:bg-gray-900 py-10 text-center">
+    <div class="text-sm text-gray-500 dark:text-gray-400">
+      <img src="assets/digitalcooklogo.png" class="w-32 h-auto mx-auto sm:w-40 md:w-48">
+      <ul class="flex justify-center mt-1 space-x-5">
+        <li>
+          <a href="#" class="text-gray-500 hover:text-gray-900">
+            <svg class="w-5 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill-rule="evenodd"
+                d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                clip-rule="evenodd"></path>
+            </svg>
+          </a>
+        </li>
+        <li>
+            <a href="https://www.linkedin.com/in/badr-nejaa/" class="text-gray-500 hover:text-gray-900">
+                <svg class="w-4 h-6" fill="currentColor" viewBox="0 0 24 24" >
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+            </a>
+        </li>
+        <!-- Ajoutez d'autres icônes de réseaux sociaux ici -->
+      </ul>
+      <p>&copy; All Copyright 2025</p>
+    </div>
+  </footer>

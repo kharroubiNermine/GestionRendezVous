@@ -1,0 +1,94 @@
+<app-navbar></app-navbar>
+<body class="bg-blue-50 font-sans mt-5">
+    
+   
+      
+   
+  
+    <!-- Header Section -->
+    <header class="relative bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-10 overflow-hidden">
+      <div class="absolute inset-0 bg-grid-white/[0.05] bg-[size:16px]"></div>
+      <div class="relative max-w-4xl mx-auto px-6 text-center">
+        <h2 class="text-3xl sm:text-4xl font-bold leading-tight">
+          Choisissez un lieu pour votre rendez-vous
+        </h2>
+        <p class="mt-4 text-lg sm:text-xl text-blue-100">
+          Sélectionnez le lieu parfait et planifiez facilement votre rendez-vous.
+        </p>
+      </div>
+      <div class="flex justify-center mb-1 mt-10">
+        <div class="flex items-center space-x-4">
+          <div class="flex items-center justify-center w-10 h-10 rounded-full bg-blue-400 text-white font-bold">
+            1
+          </div>
+          <div class="text-gray-400">→</div>
+          <div class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-500 font-bold">
+            2
+          </div>
+          <div class="text-gray-400">→</div>
+          <div class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-500 font-bold">
+            3
+          </div>
+        </div>
+      </div>
+    </header>
+  
+    <!-- Main Content -->
+    <main class="p-6">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 rounded-3xl ">
+        <!-- Card 1 -->
+        <div class="flex flex-col lg:flex-row bg-white p-6 rounded-2xl shadow-md hover:shadow-lg transition-shadow duration-300 ">
+          <div class="flex-1">
+            <h2 class="text-3xl font-semibold text-gray-800 mb-8  ">France</h2>
+            <a [routerLink]="['/calendrier']"   (click)="choisirLieu('France')" class="bg-blue-600 text-white py-2 px-4 rounded hover:bg-blue-700 transition duration-200 inline-block mt-32">Choisir ce lieu</a>
+          </div>
+          <div class="mt-4 lg:mt-0 lg:ml-4 w-full lg:w-1/2 h-full">
+            <iframe 
+              width="100%" 
+              height="100%" 
+              style="border:0" 
+              loading="lazy" 
+              allowfullscreen 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.2241315924502!2d2.3166536!3d48.8730037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x800cc459753cfc79%3A0xf9928961485259e4!2sDigitalCook%20France!5e0!3m2!1sfr!2stn!4v1736776582691!5m2!1sfr!2stn"  >
+            </iframe>
+          </div>
+        </div>
+  
+        <!-- Card 2 -->
+        <div class="flex flex-col lg:flex-row bg-white p-6 rounded-2xl shadow-md hover:shadow-lg transition-shadow duration-300 ">
+          <div class="flex-1">
+            <h2 class="text-3xl font-semibold text-gray-800 mb-8 ">Tunis</h2>
+            <a [routerLink]="['/calendrier']"  (click)="choisirLieu('Tunis')" class="bg-blue-600 text-white py-2 px-4 rounded hover:bg-blue-700 transition duration-200 inline-block mt-32">Choisir ce lieu</a>
+          </div>
+          <div class="mt-4 lg:mt-0 lg:ml-4 w-full lg:w-1/2 h-full">
+            <iframe 
+              width="100%" 
+              height="100%" 
+              style="border:0" 
+              loading="lazy" 
+              allowfullscreen 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.2241315924502!2d2.3166536!3d48.8730037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x800cc459753cfc79%3A0xf9928961485259e4!2sDigitalCook%20France!5e0!3m2!1sfr!2stn!4v1736776582691!5m2!1sfr!2stn"  >
+            </iframe>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="flex flex-col lg:flex-row bg-white p-6 rounded-2xl shadow-md hover:shadow-lg transition-shadow duration-300 ">
+          <div class="flex-1">
+            <h2 class="text-3xl font-semibold text-gray-800 mb-3 ">Djerba</h2>
+            <a [routerLink]="['/calendrier']"  (click)="choisirLieu('Djerba')" class="bg-blue-600 text-white py-2 px-4 rounded hover:bg-blue-700 transition duration-200 inline-block mt-32">Choisir ce lieu</a>
+          </div>
+          <div class="mt-4 lg:mt-0 lg:ml-4 w-full lg:w-1/2 h-full">
+            <iframe 
+              width="100%" 
+              height="100%" 
+              style="border:0" 
+              loading="lazy" 
+              allowfullscreen 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.2241315924502!2d2.3166536!3d48.8730037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x800cc459753cfc79%3A0xf9928961485259e4!2sDigitalCook%20France!5e0!3m2!1sfr!2stn!4v1736776582691!5m2!1sfr!2stn"  >
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </main>
+  
+  </body>
